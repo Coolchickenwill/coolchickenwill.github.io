@@ -1,9 +1,17 @@
-const input = document.getElementById("namn")
-const button = document.getElementById("namnKlar")
+const chess = document.getElementById("chess")
+const geodash = document.getElementById("geodash")
+const wordle = document.getElementById("wordle")
 
-function greet() {
-  let namn = input.value;
-  alert("Hej " + namn + ", vill du spela? 🔫");
-}
+const frame = document.getElementById("frame")
 
-button.addEventListener("click", greet);
+chess.addEventListener("click", function() {
+    frame.src = "https://selenite.cc/resources/semag/chess/index.html"
+})
+
+geodash.addEventListener("click", function() {
+    frame.src = "https://selenite.cc/resources/semag/webdash/index.html"
+})
+
+wordle.addEventListener("click", function() {
+    frame.src = "https://selenite.cc/resources/semag/wordle/index.html"
+})
